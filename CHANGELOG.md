@@ -8,6 +8,9 @@ Version numbers follow Semantic Versioning where practical.
 
 ## [Unreleased]
 
+### Security
+- Updated vulnerable dependencies: Vite, DOMPurify, undici, ws, parse5 and source-map-js. No application code changes.
+
 ### Changed
 - Models Hub: tiles and the "Open model" list are now ordered newest / most important first: Meta-Intelligence, then AnomalyMind, PatternSense, DecisionScore.
 - Models Hub: the Introduction section is now a short Target / Strategy statement and no longer names individual models.
